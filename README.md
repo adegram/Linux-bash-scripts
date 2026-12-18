@@ -4,6 +4,7 @@ A collection of Linux administration and Bash scripting projects focused on syst
 
 The projects cover practical Linux and shell scripting workflows that can be used to automate repetitive tasks and manage Linux-based systems.
 
+
 ## What You'll Find Here
 
 The projects cover different areas of Linux administration and Bash automation, including:
@@ -16,6 +17,7 @@ The projects cover different areas of Linux administration and Bash automation, 
 - Monitoring scripts
 - Container management
 - Troubleshooting scripts
+
 
 Projects may vary in scope and are organized separately based on the task or automation workflow being demonstrated.
 
